@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة ptl_si للغة APL
 
 مكتبة ptl_si للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ptl_si`.
